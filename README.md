@@ -20,7 +20,7 @@ My focus is on **Linux system administration**, **containerization**, and **DevO
 
 ## 🛠 Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=arch,docker,nginx,git,githubactions,bash,vscode)](https://github.com/Nurasyl742)
+<kbd>🐧 Arch Linux</kbd> &nbsp; <kbd>🐳 Docker</kbd> &nbsp; <kbd>🌐 Nginx</kbd> &nbsp; <kbd>🌿 Git</kbd> &nbsp; <kbd>⚙️ GitHub Actions</kbd> &nbsp; <kbd>💻 Zsh / Bash</kbd> &nbsp; <kbd>📝 VS Code</kbd>
 
 ## 🚀 Featured Project
 
